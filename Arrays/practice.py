@@ -13,7 +13,7 @@ arr=list(map(int,input().split()))
 k=int(input())
 print(sliding_window(arr,k))
 
-#variable sliding window
+#2 variable sliding window
 def var_sli_win(arr,k):
     win_sum=0
     left=0
