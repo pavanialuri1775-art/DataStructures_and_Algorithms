@@ -3,7 +3,7 @@
 #  in python we use adjacency list to represent the graph
 
 def dijkstra(graph,source):
-#step2:Create our distance table
+# step2:Create our distance table
     dist={}
     for node in graph:
         dist[node]=float('inf')
