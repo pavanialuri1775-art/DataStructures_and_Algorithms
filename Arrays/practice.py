@@ -28,4 +28,3 @@ def var_sli_win(arr,k):
         return 0
     else:
         return min_len
-
