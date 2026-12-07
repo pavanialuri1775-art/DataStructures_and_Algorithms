@@ -8,6 +8,7 @@ for i in range(len(arr)):#4
     new_lst.append(ls)
 print(new_lst)
 
+#2
 def prime(n):
     if n<=1:
         return False
