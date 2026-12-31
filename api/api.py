@@ -15,4 +15,6 @@ try:
     data=res.json()
     print("Name:", data["name"])
 except Exception as e:
-    print("Error:", e)
+    print("Error:", e)       
+    
+    
